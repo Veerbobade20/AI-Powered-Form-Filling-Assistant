@@ -223,7 +223,7 @@ export function LandingPage() {
                                 <div className="w-24 h-24 mx-auto rounded-full bg-purple-100 flex items-center justify-center text-purple-600 mb-4 text-2xl font-bold">
                                     VB
                                 </div>
-                                <h3 className="text-xl font-bold mb-1">Veer Bobde</h3>
+                                <h3 className="text-xl font-bold mb-1">Veer Bobade</h3>
                                 <p className="text-sm text-purple-600 dark:text-purple-400 font-medium mb-4">{t.co_developer}</p>
                                 <p className="text-muted-foreground text-sm mb-6">
                                     {t.co_developer_desc}
